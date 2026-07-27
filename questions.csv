@@ -1,0 +1,310 @@
+﻿Category,IRN,8th/10th Var,8th/10th Grade Question & Response Codes,12th Grade Var,12th Grade Question & Response Codes
+Tobacco/Nicotine Use,00760,V7101,"The following questions are about cigarette smoking.
+Have you ever smoked cigarettes?
+Note: Original variable V7101 recoded (1 = 0) (2 thru 7 = 1) (-9 = -9)",V2101D,"Have you ever smoked cigarettes?
+0=""No"" 1=""Yes""
+Note: Original variable V2101 recoded (1 = 0) (2 thru 5 = 1) (-9 = -9)"
+Tobacco/Nicotine Use,39010,V7962,"Item number: 39010
+Have you ever seen or heard of nicotine pouches before now?
+2=""No"" 1=""Yes""",V7962,"Item Number: 39010
+Have you ever seen or heard of nicotine pouches before now?
+1=""Yes"" 2=""No"""
+Tobacco/Nicotine Use,39020,V7963,"Item number: 39020
+Have you ever used nicotine pouches, even one or two times?
+2=""No"" 1=""Yes""",V7963,"Item Number: 39020
+Have you ever used nicotine pouches, even one or two times?
+1=""Yes"" 2=""No"""
+Tobacco/Nicotine Use,39030,V7964,"Item number: 39030
+On how many occasions have you used nicotine pouches . . . in your lifetime
+1=""0 Occasions"" 2=""1-2 Occasions"" 3=""3-5 Occasions"" 4=""6-9 Occasions"" 5=""10-19 Occasions"" 6=""20-39 Occasions"" 7=""40 or More""",V7964,"Item Number: 39030
+On how many occasions have you used nicotine pouches... ...in your lifetime?
+1=""0 Occasions"" 2=""1-2 Occasions"" 3=""3-5 Occasions"" 4=""6-9 Occasions"" 5=""10-19 Occasions"" 6=""20-39 Occasions"" 7=""40 or More"""
+Tobacco/Nicotine Use,34230,V7648,"Item Number: 34230
+To ""vape"" is to use a device such as a JUUL, vape-pen, e-cigarette, or e-vaporizer to inhale a vapor into the lungs.
+Have you ever vaped?
+0=""No"" 1=""Yes""",V2566,"Item Number: 34230
+To ""vape"" is to use a device such as a JUUL, vape-pen, e-cigarette, e-hookah,
+or e-vaporizer to inhale a vapor into the lungs. Have you ever vaped?
+0=""No"" 1=""Yes"""
+Tobacco/Nicotine Use,35910,V7780,"Item Number: 35910
+In your LIFETIME how often have you vaped nicotine?
+1=""Never"" 2=""Once or twice"" 3=""Occasionally but not regularly"" 4=""Regularly in the past"" 5=""Regularly now""",V7780,"Item Number: 35910
+In your LIFETIME how often have you vaped nicotine?
+1=""Never"" 2=""Once or twice"" 3=""Occasionally but not regularly"" 4=""Regularly in the past"" 5=""Regularly now""
+Note: In 2021, this question was added to forms 1 and 2, and is now on all six forms."
+Tobacco/Nicotine Use,35950,V7783,"Item Number: 35950
+In your LIFETIME how often have you... vaped marijuana?
+1=""Never"" 2=""Once or twice"" 3=""Occasionally but not regularly"" 4=""Regularly in the past"" 5=""Regularly now""",V7783,"Item Number: 35950
+In your LIFETIME how often have you... ...vaped marijuana?
+1=""Never"" 2=""Once or twice"" 3=""Occasionally but not regularly"" 4=""Regularly in the past"" 5=""Regularly now""
+Note: In 2021, this question was added to forms 1 and 2, and is now on all six forms."
+Tobacco/Nicotine Use,35980,V7786,"Item Number: 35980
+In your LIFETIME how often have you vaped just flavoring?
+1=""Never"" 2=""Once or twice"" 3=""Occasionally but not regularly"" 4=""Regularly in the past"" 5=""Regularly now""",V7786,"Item Number: 35980
+In your LIFETIME how often have you vaped just flavoring?
+1=""Never"" 2=""Once or twice"" 3=""Occasionally but not regularly"" 4=""Regularly in the past"" 5=""Regularly now""
+Note: In 2021, this question was added to forms 1 and 2, and is now on all six forms."
+Tobacco/Nicotine Use,39040,V7965,"Item number: 39040
+On how many occasions have you used nicotine pouches . . . during the last 12 months?
+1=""0 Occasions"" 2=""1-2 Occasions"" 3=""3-5 Occasions"" 4=""6-9 Occasions"" 5=""10-19 Occasions"" 6=""20-39 Occasions"" 7=""40 or More""",V7965,"Item Number: 39040
+On how many occasions have you used nicotine pouches... ...during the last 12 months?
+1=""0 Occasions"" 2=""1-2 Occasions"" 3=""3-5 Occasions"" 4=""6-9 Occasions"" 5=""10-19 Occasions"" 6=""20-39 Occasions"" 7=""40 or More"""
+Tobacco/Nicotine Use,35920,V7781,"Item Number: 35920
+During the LAST 12 MONTHS have you vaped nicotine?
+1=""Yes"" 2=""No""",V7781,"Item Number: 35920
+During the LAST 12 MONTHS have you vaped nicotine?
+1=""Yes"" 2=""No""
+Note: In 2021, this question was added to forms 1 and 2, and is now on all six forms."
+Tobacco/Nicotine Use,35960,V7784,"Item Number: 35960
+During the LAST 12 MONTHS have you . . . vaped marijuana?
+1=""Yes"" 2=""No""",V7784,"Item Number: 35960
+During the LAST 12 MONTHS have you... ..vaped marijuana?
+1=""Yes"" 2=""No""
+Note: In 2021, this question was added to forms 1 and 2, and is now on all six forms."
+Tobacco/Nicotine Use,35990,V7787,"Item Number: 35990
+During the LAST 12 MONTHS have you vaped just flavoring?
+1=""Yes"" 2=""No""",V7787,"Item Number: 35990
+During the LAST 12 MONTHS have you vaped just flavoring?
+1=""Yes"" 2=""No""
+Note: In 2021, this question was added to forms 1 and 2, and is now on all six forms."
+Tobacco/Nicotine Use,00780,V7102,"How frequently have you smoked cigarettes during the past 30 days?
+Note: Original variable V7102 recoded (1 = 0) (2 thru 7 = 1) (-9 = -9)",V2102D,"How frequently have you smoked cigarettes during the past 30 days?
+0=""No"" 1=""Yes""
+Note: Original variable V2102 recoded (1 = 0) (2 thru 7 = 1) (-9 = -9)"
+Tobacco/Nicotine Use,39050,V7966,"Item number: 39050
+On how many occasions have you used nicotine pouches . . . during the last 30 days?
+1=""0 Occasions"" 2=""1-2 Occasions"" 3=""3-5 Occasions"" 4=""6-9 Occasions"" 5=""10-19 Occasions"" 6=""20-39 Occasions"" 7=""40 or More""",V7966,"Item Number: 39050
+On how many occasions have you used nicotine pouches... ...during the last 30 days?
+1=""0 Occasions"" 2=""1-2 Occasions"" 3=""3-5 Occasions"" 4=""6-9 Occasions"" 5=""10-19 Occasions"" 6=""20-39 Occasions"" 7=""40 or More"""
+Tobacco/Nicotine Use,33720,V7615,"Item number: 33720
+During the LAST 30 DAYS, on how many days (if any) have you used . . . Large cigars?
+1=""None"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-30 Days""",V2547,"Item Number: 33720
+During the LAST 30 DAYS, on how many days (if any) have you used... ...large cigars?
+1=""None"" 2=""1-2 days"" 3=""3-5 days"" 4=""6-9 days"" 5=""10-19 days"" 6=""20-30 Days"""
+Tobacco/Nicotine Use,33730,V7616,"Item number: 33730
+During the LAST 30 DAYS, on how many days (if any) have you used . . . Flavored little cigars or cigarillos?
+1=""None"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-30 Days""",V2548,"Item Number: 33730
+During the LAST 30 DAYS, on how many days (if any) have you used... ...flavored little cigars or cigarillos?
+1=""None"" 2=""1-2 days"" 3=""3-5 days"" 4=""6-9 days"" 5=""10-19 days"" 6=""20-30 Days"""
+Tobacco/Nicotine Use,33740,V7617,"Item number: 33740
+During the LAST 30 DAYS, on how many days (if any) have you used . . . regular little cigars or cigarillos?
+1=""None"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-30 Days""",V2549,"Item Number: 33740
+During the LAST 30 DAYS, on how many days (if any) have you used... ...regular little cigars or cigarillos?
+1=""None"" 2=""1-2 days"" 3=""3-5 days"" 4=""6-9 days"" 5=""10-19 days"" 6=""20-30 Days"""
+Tobacco/Nicotine Use,34050,V7642,"Item number: 34050
+During the LAST 30 DAYS, on how many days (if any) have you used . . . tobacco using a hookah (water pipe)?
+1=""None"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-30 Days""",V2564,"Item Number: 34050
+During the LAST 30 DAYS, on how many days (if any) have you used... ...tobacco using a hookah (water pipe)?
+1=""None"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-30 Days"""
+Tobacco/Nicotine Use,34390,V7669,"Item Number: 34390
+During the LAST 30 DAYS, on how many days (if any) have you used . . . smokeless tobacco (chewing tobacco, snuff, plug, dipping
+tobacco, snus)?
+1=""None"" 2=""1-2 days"" 3=""3-5 days"" 4=""6-9 days"" 5=""10-19 days"" 6=""20-30 Days""",V2576,"Item Number: 34390
+During the LAST 30 DAYS, on how many days (if any) have you used... ...
+smokeless tobacco (chewing tobacco, snuff, plug, dipping tobacco, snus)?
+1=""None"" 2=""1-2 days"" 3=""3-5 days"" 4=""6-9 days"" 5=""10-19 days"" 6=""20-30 Days"""
+Tobacco/Nicotine Use,39000,V7960,"Item Number: 39000
+During the LAST 30 DAYS, on how many days (if any) have you used . . . nicotine gummies?
+1=""None"" 2=""1-2 days"" 3=""3-5 days"" 4=""6-9 days"" 5=""10-19 days"" 6=""20-30 days""",V7960,"Item Number: 39000
+During the LAST 30 DAYS, on how many days (if any) have you used... ...nicotine gummies?
+1=""None"" 2=""1-2 days"" 3=""3-5 days"" 4=""6-9 days"" 5=""10-19 days"" 6=""20-30 Days"""
+Tobacco/Nicotine Use,38990,V7961,"Item Number: 38990
+During the LAST 30 DAYS, on how many days (if any) have you used . . . nicotine hard candy or nicotine mints?
+1=""None"" 2=""1-2 days"" 3=""3-5 days"" 4=""6-9 days"" 5=""10-19 days"" 6=""20-30 days""",V7961,"Item Number: 38990
+During the LAST 30 DAYS, on how many days (if any) have you used... ...nicotine hard candy or nicotine mints?
+1=""None"" 2=""1-2 days"" 3=""3-5 days"" 4=""6-9 days"" 5=""10-19 days"" 6=""20-30 Days"""
+Tobacco/Nicotine Use,35930,V7782,"Item Number: 35930
+On how many DAYS (if any) during the LAST 30 DAYS have you vaped nicotine?
+1=""0 Days"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-29 Days"" 7=""30 Days""",V7782,"Item Number: 35930
+On how many DAYS (if any) during the LAST 30 DAYS have you vaped nicotine?
+1=""0 Days"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-29 Days"" 7=""30 Days""
+Note: In 2021, this question was added to forms 1 and 2, and is now on all six forms."
+Tobacco/Nicotine Use,35970,V7785,"Item Number: 35970
+On how many DAYS (if any) during the LAST 30 DAYS have you . . . vaped marijuana?
+1=""0 Days"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-29 Days"" 7=""30 Days""",V7785,"Item Number: 35970
+On how many DAYS (if any) during the LAST 30 DAYS have you... ...vaped marijuana?
+1=""0 Days"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-29 Days"" 7=""30 Days""
+Note: In 2021, this question was added to forms 1 and 2, and is now on all six forms."
+Tobacco/Nicotine Use,36000,V7788,"Item Number: 36000
+On how many DAYS (if any) during the LAST 30 DAYS have you vaped just flavoring?
+1=""0 Days"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-29 Days"" 7=""30 Days""",V7788,"Item Number: 36000
+On how many DAYS (if any) during the LAST 30 DAYS have you vaped just flavoring?
+1=""0 Days"" 2=""1-2 Days"" 3=""3-5 Days"" 4=""6-9 Days"" 5=""10-19 Days"" 6=""20-29 Days"" 7=""30 Days""
+Note: In 2021, this question was added to forms 1 and 2, and is now on all six forms."
+Tobacco/Nicotine Use,35940,V7789,"Item Number: 35940
+Did you first start vaping nicotine in the LAST 30 DAYS?
+1=""Yes"" 2=""No""",V7789,"Item Number: 35940
+Did you first start vaping nicotine in the LAST 30 DAYS?
+1=""Yes"" 2=""No"""
+Tobacco/Nicotine Use,35590,V7724,"Item Number: 35590
+Have you ever vaped something other than nicotine, marijuana, or just flavoring?
+1=""Yes"" 2=""No"" -9=""Did not answer"" -7=""No vaping 30 days"" -6=""No vaping"" -5=""No JUUL vaping""",V7724,"Item Number: 35590
+Have you ever vaped something other than nicotine, marijuana, or just flavoring?
+1=""Yes"" 2=""No"" -9=""Missing"""
+Tobacco/Nicotine Use,35551,V7791,"Item Number: 35551
+What is the brand name of the vaping device you use most often?
+1=""JUUL"" 2=""SMOK"" 4=""Vuse"" 6=""Other [capture write in]"" 7=""Breeze"" 8=""Puff Bar""",V7791,"Item Number: 35551
+What is the brand name of the vaping device you use most often?
+1=""JUUL"" 2=""SMOK"" 4=""Vuse"" 6=""Other [capture write in]"" 7=""Breeze"" 8=""Puff Bar"""
+Tobacco/Nicotine Use,36020,V7793,"Item Number: 36020
+When you vape nicotine, which type of flavor do you use most often? (Select one flavor that is the best fit.)
+1=""Sweet (Chocolate, Creme, etc.)"" 2=""Fruit (Mango, Strawberry, etc.)"" 3=""Tobacco ""4=""Mint"" 5=""Menthol""
+6=""Unflavored"" 7=""Ice-fruit combinations (Blueberry Ice, Banana Ice, etc.)""",V7793,"Item Number: 36020
+When you vape nicotine, which type of flavor do you use most often? (Select one flavor that is the best fit.)
+1=""Sweet (Chocolate, Creme, etc.)"" 2=""Fruit (Mango, Strawberry, etc.)"" 3=""Tobacco "" 4=""Mint "" 5=""Menthol "" 6=""Unflavored""
+7=""Ice-fruit combinations (Blueberry Ice, Banana Ice, etc.)"""
+Tobacco/Nicotine Use,38080,V7884,"Item Number: 38080
+The last time you used a vaping device, how did you get it?
+0=""Took from a relative without asking"" 1=""Given for free by a friend"" 2=""Given for free by a relative""
+3=""Bought from a friend"" 4=""Bought from a relative"" 5=""At a convenience store (such as 7-Eleven) or a gas station""
+6=""At a 'vape' store"" 7=""Over the internet"" 8=""From a person who is known to sell a vaping device to kids (a dealer)""
+9=""Other""",V7884,"Item Number: 38080
+The last time you used a vaping device how did you get it?
+0=""Took from a relative without asking""
+1=""Given for free by a friend""
+2=""Given for free by a relative""
+3=""Bought from a friend""
+4=""Bought from a relative""
+5=""At a convenience store (such as 7-Eleven) or a gas station""
+6=""At a ""vape"" store""
+7=""Over the internet""
+8=""From a person who is known to sell a vaping device to kids (a dealer)""
+9=""Other"""
+Tobacco/Nicotine Use,38100,V7887,"During the last 30 days have you vaped nicotine on school grounds during school hours?
+1=""Yes"" 2=""No""
+Note: This question was dropped from the 2022 surveys (forms 2 and 4) and added back in the 2023 surveys (to
+forms 2 and 4). This question is not included in forms 1 and 3.",V7887,"Item Number: 38100
+During the last 30 days have you vaped nicotine on school grounds during school hours?
+1=""Yes"" 2=""No""
+Note: This question was dropped from the 2022 surveys (forms 1, 2, and 3)
+and added back in the 2023 surveys (to forms 1, 2, and 3). This question
+is not included in forms 4, 5, and 6."
+Tobacco/Nicotine Use,38180,V7931,"Item Number: 38180
+In your opinion how addictive is. . . Vaping nicotine regularly
+8=""I don't know"" 1=""Not at all addictive"" 2=""A little addictive"" 3=""Somewhat addictive"" 4=""Very addictive""",V7931,"Item Number: 38180
+In your opinion how addictive is... ...vaping nicotine regularly
+8=""I don't know""
+1=""Not at all addictive""
+2=""A little addictive""
+3=""Somewhat addictive""
+4=""Very addictive"""
+Demographic,00030,V7202,"Item number: 00030
+What is your sex?
+1=""Male"" 2=""Female"" 3=""Other"" 4=""Prefer not to answer""",V2150,"Item Number: 00030
+What is your sex?
+1=""Male"" 2=""Female"" 3=""Other"" 4=""Prefer not to answer"""
+Demographic,00310,V7215,"Item number: 00310
+The next three questions ask about your parents. If you were raised mostly by foster parents, stepparents, or
+others, answer for them. For example, if you have both a stepfather and a natural father, answer for the one that
+was the most important in raising you.
+What is the highest level of schooling your father completed?
+1=""Completed grade school or less"" 2=""Some high school"" 3=""Completed high school"" 4=""Some college""
+5=""Completed college"" 6=""Graduate or professional school after college"" 7=""Don't know, or does not apply""",V2163,"Item Number: 00310
+The next three questions ask about your parents. If you were raised mostly
+by foster parents, stepparents, or others, answer for them. For example,
+if you have both a stepfather and a natural father, answer for the one that
+was the most important in raising you. What is the highest level of
+schooling your father completed?
+1=""Completed grade school or less"" 2=""Some high school"" 3=""Completed
+high school"" 4=""Some college"" 5=""Completed college"" 6=""Graduate or
+professional school after college"" 7=""Don't know, or does not apply"""
+Demographic,00320,V7216,"Item number: 00320
+What is the highest level of schooling your mother completed?
+1=""Completed grade school or less"" 2=""Some high school"" 3=""Completed high school"" 4=""Some college""
+5=""Completed college"" 6=""Graduate or professional school after college"" 7=""Don't know, or does not apply""",V2164,"Item Number: 00320
+What is the highest level of schooling your mother completed?
+1=""Completed grade school or less"" 2=""Some high school"" 3=""Completed
+high school"" 4=""Some college"" 5=""Completed college"" 6=""Graduate or
+professional school after college"" 7=""Don't know, or does not apply"""
+Demographic,00090,V7206,"Item number: 00090
+Which of the following people live in the same household with you? (Mark all that apply.)
+Father (or stepfather)
+0=""Unmarked"" 1=""Marked""",V2155,"Item Number: 00090
+Which of the following people live in the same household with you? (Mark all that apply.)
+Father (or male guardian)
+0=""UNMARKED"" 1=""MARKED"""
+Demographic,00100,V7207,"Item number: 00100
+Which of the following people live in the same household with you? (Mark all that apply.)
+Mother (or stepmother)
+0=""Unmarked"" 1=""Marked""",V2156,"Item Number: 00100
+Which of the following people live in the same household with you? (Mark all that apply.)
+Mother (or female guardian)
+0=""UNMARKED"" 1=""MARKED"""
+Personality/Risk,12550,V8501,"Item number: 12550
+How much do you agree or disagree with each of the following statements?
+I take a positive attitude toward myself
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2433,"Item Number: 12550
+How much do you agree or disagree with each of the following statements?
+I take a positive attitude toward myself
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Personality/Risk,12570,V8504,"Item number: 12570
+How much do you agree or disagree with each of the following statements?
+I feel I am a person of worth, on an equal plane with others
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2434,"Item Number: 12570
+How much do you agree or disagree with each of the following statements?
+I feel I am a person of worth, on an equal plane with others
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Personality/Risk,12580,V8508,"Item number: 12580
+How much do you agree or disagree with each of the following statements?
+I am able to do things as well as most other people
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2435,"Item Number: 12580
+How much do you agree or disagree with each of the following statements?
+I am able to do things as well as most other people
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Personality/Risk,12660,V8503,"Item number: 12660
+How much do you agree or disagree with each of the following statements?
+I feel I do not have much to be proud of
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2437,"Item Number: 12660
+How much do you agree or disagree with each of the following statements?
+I feel I do not have much to be proud of
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Personality/Risk,12680,V8507,"Item number: 12680
+How much do you agree or disagree with each of the following statements?
+Sometimes I think that I am no good at all
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2438,"Item Number: 12680
+How much do you agree or disagree with each of the following statements?
+Sometimes I think that I am no good at all
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Personality/Risk,12720,V8511,"Item number: 12720
+How much do you agree or disagree with each of the following statements?
+I feel that I can't do anything right
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2439,"Item Number: 12720
+How much do you agree or disagree with each of the following statements?
+I feel that I can't do anything right
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Personality/Risk,12750,V8513,"Item number: 12750
+How much do you agree or disagree with each of the following statements?
+I feel that my life is not very useful
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2440,"Item Number: 12750
+How much do you agree or disagree with each of the following statements?
+I feel that my life is not very useful
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Personality/Risk,34350,V7660,"Item Number: 34350
+How much do you agree or disagree with each of the following?
+I often feel anxious
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2620,"Item Number: 34350
+How much do you agree or disagree with each of the following statements? I often feel anxious
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Personality/Risk,07050,V7503,"Item number: 07050
+How much do you agree or disagree with each of the following statements?
+I get a real kick out of doing things that are a little dangerous
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2332,"Item Number: 07050
+How much do you agree or disagree with each of the following statements?
+I get a real kick out of doing things that are a little dangerous
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Personality/Risk,07060,V7506,"Item number: 07060
+How much do you agree or disagree with each of the following statements?
+I like to test myself every now and then by doing something a little risky.
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree""",V2333,"Item Number: 07060
+How much do you agree or disagree with each of the following statements?
+I like to test myself every now and then by doing something a little risky
+1=""Disagree"" 2=""Mostly Disagree"" 3=""Neither"" 4=""Mostly Agree"" 5=""Agree"""
+Geographic,80013,V507,"Region of the country, based on Census categories, in which respondent's school is located.
+1=Northeast 2=Midwest 3=South 4=West",V13,"Region of the country, based on Census categories, in which respondent's school is located.
+1=Northeast 2=Midwest 3=South 4=West"
+Geographic,80016,V508,"Component variable, along with V509, for a standardized 3-category measure of population density (Large MSA / Other MSA / Non-MSA).
+0=""Non Self-representing"" 1=""Self-representing""",V16,"Component variable, along with V17, for a standardized 3-category measure of population density (Large MSA / Other MSA / Non-MSA).
+0=""Non Self-representing"" 1=""Self-representing"""
+Geographic,80017,V509,"MSA: Metropolitan Statistical Area (US Census) - county/group of counties containing a city of 50,000+.
+0=Not MSA 1=MSA",V17,"MSA: Metropolitan Statistical Area (US Census) - county/group of counties containing a city of 50,000+.
+0=Not MSA 1=MSA"
